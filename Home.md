@@ -8,6 +8,7 @@ This solution is developed for gathering information about actually spent work h
 
 I hope it will be interesting for small and medium teams elaborating their projects.
 
-
 "Microsoft Project Server" and "Microsoft Project" are registered trademarks of Microsoft Corporation. For more information about MS Project go to https://products.office.com/en/project/project-and-portfolio-management-software
 Redmine is the opensource web application for project management. For more information about Redmine go to https://www.redmine.org/
+
+Thanks to @timhall for framework https://github.com/VBA-tools/VBA-Web 
